@@ -1,8 +1,16 @@
 <a href="https://github.com/atharv01h"><img src="assets/hero.svg" width="100%" alt="Atharv Hatwar · Software developer · @atharv01h"></a>
 
-I build **desktop apps and developer tools**. I’m a B.Tech Computer Engineering graduate from **DY Patil University, Pune**.
+I’m a **software developer and open source contributor** with a B.Tech in Computer Engineering from **DY Patil University, Pune**.
 
-I like seeing how much I can get a laptop to do offline. My projects range from a native Windows launcher to an animation studio that runs entirely on your machine.
+I build desktop apps and developer tools, from a native Windows launcher to an animation studio that runs entirely offline.
+
+## <img src="assets/icons/merge.svg" width="30" align="absmiddle" alt=""> Open source
+
+**[Quarkus](https://github.com/quarkusio/quarkus) · Gradle plugin**
+
+I fixed a [Gradle 9 build failure](https://github.com/quarkusio/quarkus/issues/54729) in projects that use Jandex. My change tells Gradle to run six Quarkus tasks, including `imageBuild` and `imagePush`, after Jandex finishes indexing.
+
+[PR #54730](https://github.com/quarkusio/quarkus/pull/54730) merged on June 11, 2026 · Included in [Quarkus 3.33.3](https://github.com/quarkusio/quarkus/releases/tag/3.33.3)
 
 ## <img src="assets/icons/work.svg" width="30" align="absmiddle" alt=""> Selected work
 
@@ -27,7 +35,7 @@ I like seeing how much I can get a laptop to do offline. My projects range from 
 | Backend | Java · Spring Boot · Hibernate · Node.js · Express |
 | Data | MySQL · SQLite · JDBC |
 | Systems | Rust · C# · Windows · Linux · WSL&nbsp;2 |
-| Workflow | Git · GitHub Actions · CMake · FFmpeg |
+| Workflow | Git · GitHub Actions · Gradle · CMake · FFmpeg |
 
 ## <img src="assets/icons/activity.svg" width="30" align="absmiddle" alt=""> GitHub activity
 
