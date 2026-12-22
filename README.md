@@ -1,87 +1,54 @@
-<div align="center">
-  
-  <img src="https://media.tenor.com/1-qI0fT7B7IAAAAj/wizard-pixel-art.gif" width="150" alt="8-bit Wizard" />
-  
-  <h1>
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=20&pause=2000&color=FFD700&center=true&vCenter=true&width=800&height=40&lines=GREETINGS,+TRAVELER!;HELLO,+I'M+ATHARV!;LVL+99+JAVA+ARCHITECT" alt="Typing SVG" />
-  </h1>
-  <p style="font-family: monospace; font-size: 16px; color: #aaaaaa;">
-    <i>"Architecting high-performance backend spells and robust data structures."</i>
-  </p>
-</div>
+<a href="https://github.com/atharv01h"><img src="assets/hero.svg" width="100%" alt="Atharv Hatwar · Software developer · @atharv01h"></a>
 
-<br>
+I build **desktop apps and developer tools**. I’m a B.Tech Computer Engineering graduate from **DY Patil University, Pune**.
 
-<div align="center">
-  <table style="border-collapse: collapse; border: 4px solid #333; background-color: #0a0a0a; color: #00ff00;">
-    <tr>
-      <td width="310" valign="top" style="border: 2px dashed #444; padding: 20px;">
-        <h3 align="center" style="color: #FFD700; font-family: monospace;">[ CHARACTER STATS ]</h3>
-        <p style="font-family: monospace; margin: 5px 0;"><b>HP:</b> 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 9999/9999</p>
-        <p style="font-family: monospace; margin: 5px 0;"><b>MP:</b> 🟦🟦🟦🟦🟦🟦🟦🟦🟦⬛ 8500/9999</p>
-        <hr style="border: 1px dashed #444; margin: 15px 0;">
-        <p style="font-family: monospace; margin: 5px 0;"><b>CLASS:</b> Backend Sorcerer</p>
-        <p style="font-family: monospace; margin: 5px 0;"><b>GUILD:</b> Full Stack Engineers</p>
-        <p style="font-family: monospace; margin: 5px 0;"><b>BASE:</b> Pune, India</p>
-      </td>
-      <td width="310" valign="top" style="border: 2px dashed #444; padding: 20px;">
-        <h3 align="center" style="color: #FFD700; font-family: monospace;">[ ATTRIBUTES ]</h3>
-        <p style="font-family: monospace; margin: 5px 0;"><b>STR (Backend)</b> : ★★★★★ <sub><i>(Java, Python)</i></sub></p>
-        <p style="font-family: monospace; margin: 5px 0;"><b>INT (Systems)</b> : ★★★★★ <sub><i>(Microservices)</i></sub></p>
-        <p style="font-family: monospace; margin: 5px 0;"><b>DEX (DevOps)</b>  : ★★★★☆ <sub><i>(Docker, Linux)</i></sub></p>
-        <p style="font-family: monospace; margin: 5px 0;"><b>CON (Databases)</b> : ★★★★★ <sub><i>(MySQL, ORM)</i></sub></p>
-        <p style="font-family: monospace; margin: 5px 0;"><b>CHR (Frontend)</b> : ★★★☆☆ <sub><i>(JS, HTML/CSS)</i></sub></p>
-      </td>
-    </tr>
-  </table>
-</div>
+I like seeing how much I can get a laptop to do offline. In Stickman Studio, that means going from a script to a narrated animation without sending a word to the cloud.
 
-<br>
+One of my smaller projects began with a question. What would a print statement sound like in Marathi?
 
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=16&pause=1000&color=FFD700&center=true&vCenter=true&width=400&height=30&lines=[+OPEN+INVENTORY+]" alt="Inventory" />
-</h2>
+<a href="https://github.com/atharv01h/Atharv-Marathi-Lang"><img src="assets/terminal.svg" width="100%" alt="Atharv Marathi Lang terminal. The command lihi bhava &quot;Namaskar Mandali!&quot; prints Namaskar Mandali!"></a>
 
-<div align="center">
-  <p style="font-family: monospace; font-size: 12px; color: #888;">Equipped Items & Artifacts</p>
-  <img src="https://skillicons.dev/icons?i=java,spring,python,mysql,hibernate,docker,linux,git&theme=dark&perline=8" alt="Tech Stack" />
-</div>
+That’s “Hello, everyone!” in [Atharv Marathi Lang](https://github.com/atharv01h/Atharv-Marathi-Lang), a small language I wrote in TypeScript with its own interpreter and browser editor.
 
-<br><br>
+## <img src="assets/icons/work.svg" width="30" align="absmiddle" alt=""> Selected work
 
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=16&pause=1000&color=FFD700&center=true&vCenter=true&width=400&height=30&lines=[+QUEST+LOG+]" alt="Quest Log" />
-</h2>
+<a href="https://github.com/atharv01h/Stickman-Studio"><img width="100%" src="assets/projects/stickman.svg" alt="Stickman Studio turns scripts into narrated animations offline with Python, PySide6 and FFmpeg."></a>
 
-<div align="center">
-  <table style="border: 4px solid #333; background-color: #0a0a0a; color: #00ff00; width: 620px;">
-    <tr>
-      <td style="padding: 20px; font-family: monospace; font-size: 14px; line-height: 1.6;">
-        ▶️ <b>CURRENT MAIN QUEST:</b><br>
-        &nbsp;&nbsp;&nbsp;Architecting high-performance, fault-tolerant backend systems.<br><br>
-        ▶️ <b>SIDE QUEST:</b><br>
-        &nbsp;&nbsp;&nbsp;Mastering advanced Data Structures & Algorithms.<br><br>
-        ▶️ <b>REPUTATION (EXP):</b><br>
-        &nbsp;&nbsp;&nbsp;1,042,938 Lines of Code Written.
-      </td>
-    </tr>
-  </table>
-</div>
+<a href="https://github.com/atharv01h/AuraBar"><img width="100%" src="assets/projects/aura.svg" alt="AuraBar is a native Windows 11 dock and launcher built with C++20, Win32 and Direct2D."></a>
 
-<br><br>
+<a href="https://github.com/atharv01h/Linkedin-Jobs-Api"><img width="100%" src="assets/projects/jobs.svg" alt="LinkedIn Jobs API offers job search and three SDKs. Built with TypeScript, Express and Puppeteer. Unofficial."></a>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=16&pause=1000&color=FFD700&center=true&vCenter=true&width=400&height=30&lines=CHOOSE+YOUR+ACTION:" alt="Action" />
-  <br><br>
-  
-  <a href="https://linkedin.com/in/atharv-hatwar"><img src="https://img.shields.io/badge/▶_RECRUIT_PARTY_MEMBER-(LINKEDIN)-000000?style=for-the-badge&logo=linkedin&logoColor=FFD700&color=000000&labelColor=000000" alt="LinkedIn"/></a>
-  &nbsp;&nbsp;
-  <a href="mailto:atharvhatwar02@gmail.com"><img src="https://img.shields.io/badge/▶_SEND_MESSAGE-(EMAIL)-000000?style=for-the-badge&logo=gmail&logoColor=FFD700&color=000000&labelColor=000000" alt="Email"/></a>
-  
-</div>
+<a href="https://github.com/atharv01h/Peer-to-Peer-File-Sharing-System"><img width="100%" src="assets/projects/peers.svg" alt="P2P File Sharing uses a Java tracker and TCP sockets to exchange files in 64 KiB chunks."></a>
 
-<br>
+[Browse all repositories ↗](https://github.com/atharv01h?tab=repositories)
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:000000&height=60&text=GAME%20SAVED.&fontColor=FFD700&fontSize=14&fontAlignY=50" width="100%" alt="Footer"/>
-</div>
+<img src="assets/divider.svg" width="100%" alt="">
+
+## <img src="assets/icons/tools.svg" width="30" align="absmiddle" alt=""> Tools I use
+
+| Area | Languages and tools |
+| :--- | :--- |
+| Desktop | C++ · Win32 · Direct2D · Python · PySide6 |
+| Web | TypeScript · JavaScript · React · Next.js |
+| Backend | Java · Spring Boot · Hibernate · Node.js · Express |
+| Data | MySQL · SQLite · JDBC |
+| Systems | Rust · C# · Windows · Linux · WSL&nbsp;2 |
+| Workflow | Git · GitHub Actions · CMake · FFmpeg |
+
+## <img src="assets/icons/activity.svg" width="30" align="absmiddle" alt=""> GitHub activity
+
+<!-- activity:start -->
+<img src="assets/activity.svg" width="100%" alt="179 contributions on 35 active days, peaking at 37 in one week. 293 stars across 46 public non-fork repositories. Repositories by primary language — TypeScript 15, JavaScript 9, Python 6, Other 8.">
+
+<sub>21 Dec 2025 – 19 Dec 2026 · 52 full weeks, one tower per week. Stars cover 46 public non-fork repos. GitHub identifies a primary language for 38.</sub>
+<!-- activity:end -->
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## <img src="assets/icons/mail.svg" width="30" align="absmiddle" alt=""> Get in touch
+
+If you’re working on local-first software or have an idea for a tool you wish existed, I’d love to hear about it.
+
+[LinkedIn](https://www.linkedin.com/in/atharv-hatwar/) &nbsp; · &nbsp; [atharvhatwar02@gmail.com](mailto:atharvhatwar02@gmail.com)
+
+<img src="assets/footer.svg" width="100%" alt="Building what I wish existed.">
