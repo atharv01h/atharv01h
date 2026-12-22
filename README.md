@@ -2,17 +2,11 @@
 
 I build **desktop apps and developer tools**. I’m a B.Tech Computer Engineering graduate from **DY Patil University, Pune**.
 
-I like seeing how much I can get a laptop to do offline. In Stickman Studio, that means going from a script to a narrated animation without sending a word to the cloud.
-
-One of my smaller projects began with a question. What would a print statement sound like in Marathi?
-
-<a href="https://github.com/atharv01h/Atharv-Marathi-Lang"><img src="assets/terminal.svg" width="100%" alt="Atharv Marathi Lang terminal. The command lihi bhava &quot;Namaskar Mandali!&quot; prints Namaskar Mandali!"></a>
-
-That’s “Hello, everyone!” in [Atharv Marathi Lang](https://github.com/atharv01h/Atharv-Marathi-Lang), a small language I wrote in TypeScript with its own interpreter and browser editor.
+I like seeing how much I can get a laptop to do offline. My projects range from a native Windows launcher to an animation studio that runs entirely on your machine.
 
 ## <img src="assets/icons/work.svg" width="30" align="absmiddle" alt=""> Selected work
 
-<a href="https://github.com/atharv01h/Stickman-Studio"><img width="100%" src="assets/projects/stickman.svg" alt="Stickman Studio turns scripts into narrated animations offline with Python, PySide6 and FFmpeg."></a>
+<a href="https://github.com/atharv01h/Stickman-Studio"><img width="100%" src="assets/projects/studio.svg" alt="Stickman Studio · Python, PySide6 and FFmpeg. An illustrated example shows a runner racing the last train home."></a>
 
 <a href="https://github.com/atharv01h/AuraBar"><img width="100%" src="assets/projects/aura.svg" alt="AuraBar is a native Windows 11 dock and launcher built with C++20, Win32 and Direct2D."></a>
 
