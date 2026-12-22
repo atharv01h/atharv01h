@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="476" viewBox="0 0 720 476" role="img" font-family="Arial,Helvetica,sans-serif">
-<title>179 contributions on 35 active days, peaking at 37 in one week. 293 stars across 46 public non-fork repositories. Repositories by primary language — TypeScript 15, JavaScript 9, Python 6, Other 8.</title>
+<title>179 contributions on 36 active days, peaking at 37 in one week. 293 stars across 46 public non-fork repositories. Repositories by primary language — TypeScript 15, JavaScript 9, Python 7, Other 8.</title>
 <defs><linearGradient id="lit" x2="0" y2="1"><stop stop-color="#ffbd83"/><stop offset="1" stop-color="#e4749e"/></linearGradient><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#15122e"/><stop offset="1" stop-color="#463367"/></linearGradient></defs>
 <style>@media (prefers-reduced-motion:no-preference){@keyframes glint{50%{opacity:.35}}.light{animation:glint 3s infinite}}</style>
 <rect width="720" height="476" rx="16" fill="#15122e"/>
 <text x="32" y="67" fill="#fff1df" font-weight="700" font-size="48">179</text>
 <text x="32" y="102" fill="#e3defb" font-weight="400" font-size="25">Contributions</text>
-<text x="263" y="67" fill="#fff1df" font-weight="700" font-size="48">35</text>
+<text x="263" y="67" fill="#fff1df" font-weight="700" font-size="48">36</text>
 <text x="263" y="102" fill="#e3defb" font-weight="400" font-size="25">Active days</text>
 <text x="494" y="67" fill="#fff1df" font-weight="700" font-size="48">293</text>
 <text x="494" y="102" fill="#e3defb" font-weight="400" font-size="25">Repo stars</text>
@@ -182,12 +182,12 @@
 <text x="32" y="332" fill="#e3defb" font-weight="400" font-size="23">Dec 2025</text>
 <text x="583" y="332" fill="#e3defb" font-weight="400" font-size="23">Dec 2026</text>
 <text x="32" y="384" fill="#fff1df" font-weight="700" font-size="27">Repos by primary language</text>
-<rect x="32.00" y="403" width="258.95" height="10" fill="#ffae82"/>
+<rect x="32.00" y="403" width="252.31" height="10" fill="#ffae82"/>
 <text x="32" y="451" fill="#ffae82" font-weight="400" font-size="23">TypeScript 15</text>
-<rect x="290.95" y="403" width="155.37" height="10" fill="#b99bff"/>
+<rect x="284.31" y="403" width="151.38" height="10" fill="#b99bff"/>
 <text x="223" y="451" fill="#b99bff" font-weight="400" font-size="23">JavaScript 9</text>
-<rect x="446.32" y="403" width="103.58" height="10" fill="#7cdae0"/>
-<text x="412" y="451" fill="#7cdae0" font-weight="400" font-size="23">Python 6</text>
-<rect x="549.89" y="403" width="138.11" height="10" fill="#f78bb0"/>
+<rect x="435.69" y="403" width="117.74" height="10" fill="#7cdae0"/>
+<text x="412" y="451" fill="#7cdae0" font-weight="400" font-size="23">Python 7</text>
+<rect x="553.44" y="403" width="134.56" height="10" fill="#f78bb0"/>
 <text x="566" y="451" fill="#f78bb0" font-weight="400" font-size="23">Other 8</text>
 </svg>
