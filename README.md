@@ -40,9 +40,9 @@ I fixed a [Gradle 9 build failure](https://github.com/quarkusio/quarkus/issues/5
 ## <img src="assets/icons/activity.svg" width="30" align="absmiddle" alt=""> GitHub activity
 
 <!-- activity:start -->
-<img src="assets/activity.svg" width="100%" alt="179 contributions on 36 active days, peaking at 37 in one week. 293 stars across 46 public non-fork repositories. Repositories by primary language — TypeScript 15, JavaScript 9, Python 7, Other 8.">
+<img src="assets/activity.svg" width="100%" alt="179 contributions on 36 active days, peaking at 37 in one week. 302 stars across 47 public non-fork repositories. Repositories by primary language — TypeScript 15, JavaScript 9, Python 7, Other 8.">
 
-<sub>21 Dec 2025 – 19 Dec 2026 · 52 full weeks, one tower per week. Stars cover 46 public non-fork repos. GitHub identifies a primary language for 39.</sub>
+<sub>21 Dec 2025 – 19 Dec 2026 · 52 full weeks, one tower per week. Stars cover 47 public non-fork repos. GitHub identifies a primary language for 39.</sub>
 <!-- activity:end -->
 
 <img src="assets/divider.svg" width="100%" alt="">
