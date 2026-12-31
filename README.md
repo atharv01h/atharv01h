@@ -1,56 +1,57 @@
-<a href="https://github.com/atharv01h"><img src="assets/hero.svg" width="100%" alt="Atharv Hatwar · Software developer · @atharv01h"></a>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Atharv Hatwar</h1>
 
-I’m a **software developer and open source contributor** with a B.Tech in Computer Engineering from **DY Patil University, Pune**.
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-I build desktop apps and developer tools, from a native Windows launcher to an animation studio that runs entirely offline.
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-## <img src="assets/icons/merge.svg" width="30" align="absmiddle" alt=""> Open source
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=atharv01h"><img src="https://www.gitskins.com/api/section/stats?username=atharv01h&theme=github-dark&mode=dark" alt="atharv01h's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=atharv01h&theme=nightowl&hide_border=true&cache_seconds=86400" alt="atharv01h's GitHub Streak" width="49%" />
+</p>
 
-**[Quarkus](https://github.com/quarkusio/quarkus) · Gradle plugin**
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=atharv01h&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=atharv01h&theme=github-dark&mode=dark" alt="Atharv Hatwar's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=atharv01h&theme=github-dark&mode=dark" alt="atharv01h's Activity Graph" />
+</p>
 
-I fixed a [Gradle 9 build failure](https://github.com/quarkusio/quarkus/issues/54729) in projects that use Jandex. My change tells Gradle to run six Quarkus tasks, including `imageBuild` and `imagePush`, after Jandex finishes indexing.
+## 🛠️ Languages & Tools
 
-[PR #54730](https://github.com/quarkusio/quarkus/pull/54730) merged on June 11, 2026 · Included in [Quarkus 3.33.3](https://github.com/quarkusio/quarkus/releases/tag/3.33.3)
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-## <img src="assets/icons/work.svg" width="30" align="absmiddle" alt=""> Selected work
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<a href="https://github.com/atharv01h/Stickman-Studio"><img width="100%" src="assets/projects/studio.svg" alt="Stickman Studio · Python, PySide6 and FFmpeg. An illustrated example shows a runner racing the last train home."></a>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-<a href="https://github.com/atharv01h/AuraBar"><img width="100%" src="assets/projects/aura.svg" alt="AuraBar is a native Windows 11 dock and launcher built with C++20, Win32 and Direct2D."></a>
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-<a href="https://github.com/atharv01h/Linkedin-Jobs-Api"><img width="100%" src="assets/projects/jobs.svg" alt="LinkedIn Jobs API offers job search and three SDKs. Built with TypeScript, Express and Puppeteer. Unofficial."></a>
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-<a href="https://github.com/atharv01h/Peer-to-Peer-File-Sharing-System"><img width="100%" src="assets/projects/peers.svg" alt="P2P File Sharing uses a Java tracker and TCP sockets to exchange files in 64 KiB chunks."></a>
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-[Browse all repositories ↗](https://github.com/atharv01h?tab=repositories)
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<img src="assets/divider.svg" width="100%" alt="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=atharv01h&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=atharv01h&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=atharv01h&theme=github-dark&mode=dark" />
+</picture>
 
-## <img src="assets/icons/tools.svg" width="30" align="absmiddle" alt=""> Tools I use
+<div align="center">
+  <!---->
+</div>
 
-| Area | Languages and tools |
-| :--- | :--- |
-| Desktop | C++ · Win32 · Direct2D · Python · PySide6 |
-| Web | TypeScript · JavaScript · React · Next.js |
-| Backend | Java · Spring Boot · Hibernate · Node.js · Express |
-| Data | MySQL · SQLite · JDBC |
-| Systems | Rust · C# · Windows · Linux · WSL&nbsp;2 |
-| Workflow | Git · GitHub Actions · Gradle · CMake · FFmpeg |
-
-## <img src="assets/icons/activity.svg" width="30" align="absmiddle" alt=""> GitHub activity
-
-<!-- activity:start -->
-<img src="assets/activity.svg" width="100%" alt="893 contributions on 264 active days, peaking at 52 in one week. 322 stars across 46 public non-fork repositories. Repositories by primary language — TypeScript 15, JavaScript 9, Python 7, Other 8.">
-
-<sub>28 Dec 2025 – 26 Dec 2026 · 52 full weeks, one tower per week. Stars cover 46 public non-fork repos. GitHub identifies a primary language for 39.</sub>
-<!-- activity:end -->
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## <img src="assets/icons/mail.svg" width="30" align="absmiddle" alt=""> Get in touch
-
-If you’re working on local-first software or have an idea for a tool you wish existed, I’d love to hear about it.
-
-[LinkedIn](https://www.linkedin.com/in/atharv-hatwar/) &nbsp; · &nbsp; [atharvhatwar02@gmail.com](mailto:atharvhatwar02@gmail.com)
-
-<img src="assets/footer.svg" width="100%" alt="Building what I wish existed.">
+<p align="center"><sub>Atharv Hatwar · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=atharv01h">GitSkins</a></sub></p>
