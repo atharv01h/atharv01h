@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+<title>Atharv Hatwar • Software developer in Pune</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+@keyframes blink{50%{opacity:0}}
+.cursor{animation:blink 1.3s steps(1) infinite}
+@keyframes rise{50%{transform:translateY(-12px)}}
+.float{animation:rise 4s steps(6) infinite}
+}
+</style>
+<defs>
+<linearGradient id="bg" x2="1" y2=".55"><stop stop-color="#12122a"/><stop offset="1" stop-color="#10282b"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#345059"/></pattern>
+</defs>
+<rect width="640" height="360" fill="url(#bg)"/><rect width="640" height="360" fill="url(#dots)"/>
+<g font-family="Consolas,monospace" font-size="26" fill="#8befd7">
+<path d="M44 42l12 12-12 12m19-1h15" fill="none" stroke="#8befd7" stroke-width="5"/>
+<text x="96" y="63">@atharv01h</text>
+<text x="594" text-anchor="end" y="63" fill="#ffc392">PUNE, IN</text>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="108" letter-spacing="-5">
+<text x="36" y="171" fill="#fff4e4">Atharv</text>
+<text x="36" y="266">Hatwar</text></g>
+<path class="cursor" d="M452 257h50v10h-50z" fill="#ff9779"/>
+<text x="43" y="320" fill="#d9e7ec" font-size="32">Software developer</text>
+</g>
+<g class="float">
+<path fill="#f37a6b" d="M488 138h16v-14h28v14h14v14h14v-14h14v-14h28v14h14v42h-14v14h-14v14h-14v14h-14v14h-14v-14h-14v-14h-14v-14h-14v-14h-16z"/>
+<path d="M504 166v-28h28v14h-14v14z" fill="#ffdbab"/>
+<path d="M602 152h14v28h-14v14h-14v14h-14v14h-14v14h-14v-14h-14v-14h28v-14h14v-14h14v-14h14z" fill="#bc405c"/>
+<path fill="#ffdbab" d="M466 171h6v10h10v6h-10v10h-6v-10h-10v-6h10zM550 92h6v8h8v6h-8v8h-6v-8h-8v-6h8z"/>
+</g>
+</svg>

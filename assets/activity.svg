@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="258" viewBox="0 0 960 258" font-family="Arial,Helvetica,sans-serif">
+<title>901 contributions on 263 active days, with up to 52 in one week. 364 stars across 46 public non-fork repositories.</title>
+<style>@media(prefers-reduced-motion:no-preference){
+        @keyframes roll{to{transform:rotate(360deg)}}.hub{animation:roll 10s linear infinite}}</style>
+        <defs><linearGradient id="night" x2="1" y2=".5"><stop stop-color="#413451"/>
+        <stop offset="1" stop-color="#1b203a"/></linearGradient></defs>
+        <rect width="960" height="258" rx="16" fill="url(#night)"/>
+        <g transform="translate(35 42) rotate(-5 142 86)">
+        <rect y="7" width="284" height="175" rx="12" fill="#151527"/>
+        <rect width="284" height="175" rx="12" fill="#a77874"/>
+        <rect x="5" y="5" width="274" height="165" rx="9" fill="#473446"/>
+        <rect x="13" y="13" width="258" height="125" rx="7" fill="#ffdfbb"/>
+        <text x="142" y="43" font-family="Georgia,serif" font-size="26" text-anchor="middle" font-style="italic" fill="#4d3344">Pune after rain</text>
+        <path d="M13 61H271" stroke="#f09a67" stroke-width="15"/>
+        <path d="M13 76H271" stroke="#d66657" stroke-width="15"/>
+        <path d="M13 91H271" stroke="#905371" stroke-width="15"/>
+        <rect x="35" y="56" width="214" height="66" rx="33" fill="#221e32"/>
+        <rect x="111" y="74" width="62" height="30" rx="4" fill="#867393"/>
+        <path d="M120 98h44" stroke="#ffdfbb" stroke-width="3" stroke-dasharray="2 5"/>
+        <path d="M40 173l11-29h182l11 29" fill="#2d263a"/>
+<g transform="translate(70 89)"><g class="hub"><circle r="22" fill="#ffdfbb"/><circle r="14" fill="#252037" stroke="#252037" stroke-width="7" stroke-dasharray="7.33 7.33"/></g></g>
+<g transform="translate(214 89)"><g class="hub"><circle r="22" fill="#ffdfbb"/><circle r="14" fill="#252037" stroke="#252037" stroke-width="7" stroke-dasharray="7.33 7.33"/></g></g>
+</g>
+<text x="362" y="73" fill="#ffdfbb" font-weight="700" font-size="48">901</text>
+<text x="362" y="105" fill="#e1d6f1" font-weight="400" font-size="24">Contributions</text>
+<text x="560" y="73" fill="#ffdfbb" font-weight="700" font-size="48">263</text>
+<text x="560" y="105" fill="#e1d6f1" font-weight="400" font-size="24">Active days</text>
+<text x="758" y="73" fill="#ffdfbb" font-weight="700" font-size="48">364</text>
+<text x="758" y="105" fill="#e1d6f1" font-weight="400" font-size="24">Repo stars</text>
+<path d="M366.0 163.7v22.6" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M376.8 147.5v54.9" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M387.6 162.9v24.2" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M398.4 168.5v12.9" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M409.2 164.5v21.0" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M420.0 171.0v8.1" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M430.8 165.3v19.4" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M441.6 166.9v16.2" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M452.4 168.5v12.9" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M463.2 174.2v1.6" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M474.0 168.5v12.9" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M484.8 166.1v17.8" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M495.6 165.3v19.4" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M506.4 155.6v38.8" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M517.2 146.7v56.5" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M528.0 156.4v37.2" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M538.8 156.4v37.2" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M549.6 166.1v17.8" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M560.4 166.9v16.2" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M571.2 160.5v29.1" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M582.0 156.4v37.2" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M592.8 172.6v4.8" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M603.6 169.3v11.3" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M614.4 153.2v43.6" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M625.2 163.7v22.6" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M636.0 162.1v25.8" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M646.8 162.9v24.2" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M657.6 170.2v9.7" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M668.4 169.3v11.3" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M679.2 164.5v21.0" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M690.0 133.0v84.0" stroke="#ffac73" stroke-width="6" stroke-linecap="round"/>
+<path d="M700.8 140.3v69.5" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M711.6 168.5v12.9" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M722.4 148.3v53.3" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M733.2 164.5v21.0" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M744.0 162.9v24.2" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M754.8 166.1v17.8" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M765.6 160.5v29.1" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M776.4 162.1v25.8" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M787.2 154.0v42.0" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M798.0 171.0v8.1" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M808.8 160.5v29.1" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M819.6 164.5v21.0" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M830.4 166.9v16.2" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M841.2 167.7v14.5" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M852.0 154.0v42.0" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M862.8 160.5v29.1" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M873.6 156.4v37.2" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M884.4 153.2v43.6" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M895.2 164.5v21.0" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M906.0 149.2v51.7" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+<path d="M916.8 137.8v74.3" stroke="#bcaada" stroke-width="6" stroke-linecap="round"/>
+</svg>
